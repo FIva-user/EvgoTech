@@ -1,0 +1,648 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>EvgoTech — Ремонт телефонов</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+
+    <header class="header">
+        <div class="logo-block">
+            <div class="logo-icon"><img src="res/phone-icon.jpg"></div>
+            <div class="logo-text">
+                <h1>Evgo<span>Tech</span></h1>
+                <p>Ремонт телефонов</p>
+            </div>
+        </div>
+        <nav>
+            <ul class="nav-menu">
+                <li><a href="#glav" class="nav-link">Главная</a></li>
+                <li><a href="#uslugi" class="nav-link">Услуги</a></li>
+                <li><a href="#uslugi" class="nav-link">Цены</a></li>
+                <li><a href="#otzivi" class="nav-link">Отзывы</a></li>
+                <li><a href="#zayavka" class="nav-link">Заявка</a></li>
+                <li><a href="#ftr" class="nav-link">О нас</a></li>
+            </ul>
+        </nav>
+        <a href="https://t.me" target="_blank" class="tg-btn">
+            <span>✈</span> @evgotech
+        </a>
+    </header>
+
+    <!-- ГЛАВНЫЙ ЭКРАН -->
+    <main class="hero" id="glav">
+        <div class="hero-content">
+            <div class="tagline">Быстро • Качественно • Надежно</div>
+            <h2 class="hero-title">Evgo<span>Tech</span></h2>
+            <div class="hero-subtitle">Ремонт телефонов</div>
+            <p class="hero-description">
+                Профессиональный ремонт любых моделей телефонов с гарантией качества. Восстановим ваш гаджет от 15 минут в день обращения.
+            </p>
+
+            <div class="cta-buttons">
+                <button class="btn btn-primary" onclick="scrollToBlock('zayavka')">Онлайн заявка <svg xmlns="http://w3.org" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <!-- Лист бумаги / Блокнот -->
+  <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"></path>
+  <polyline points="14 2 14 8 20 8"></polyline>
+  
+  <!-- Карандаш, который пишет -->
+  <path d="M16 11l2-2a2.121 2.121 0 1 1 3 3l-2 2L15 15l1-4z"></path>
+  <line x1="9" y1="15" x2="13" y2="15"></line>
+  <line x1="9" y1="19" x2="16" y2="19"></line>
+</svg></button>
+                <button class="btn btn-secondary" onclick="scrollToBlock('uslugi')">Наши услуги <svg xmlns="http://w3.org" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+  <line x1="12" y1="5" x2="12" y2="19"></line>
+  <polyline points="19 12 12 19 5 12"></polyline>
+</svg></button>
+            </div>
+
+            <div class="benefits">
+                <div class="benefit-item">
+                    <div class="benefit-icon">⚡</div>
+                    <div class="benefit-text">
+                        <h4>Быстрый ремонт</h4>
+                        <p>от 15 минут</p>
+                    </div>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">🛡️</div>
+                    <div class="benefit-text">
+                        <h4>Гарантия</h4>
+                        <p>до 6 месяцев</p>
+                    </div>
+                </div>
+                <div class="benefit-item">
+                    <div class="benefit-icon">👍</div>
+                    <div class="benefit-text">
+                        <h4>Качество</h4>
+                        <p>на первом месте</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="hero-media">
+            <!-- Блок под фото (Замените на тег img, когда появится файл изображения) -->
+            <div class="image-placeholder">
+                <img src="res/foto-tech.jpg" alt="Ремонт телефона" class="main-image">
+                <div class="experience-badge">
+                    <p>Опыт работы более 5 лет</p>
+                </div>
+            </div>
+        </div>
+    </main>
+
+
+    <div class="services-section" id="uslugi">
+        <h2 class="services-title">Наши услуги <span>и цены</span></h2>
+
+        <div class="services-grid">
+            <!-- Колонка 1 -->
+            <div class="service-item">
+                <div class="service-info">
+                    <span class="service-icon"><svg class="neon-icon" viewBox="0 0 24 24" fill="none" xmlns="http://w3.org">
+  <!-- Фильтр для неонового свечения -->
+  <defs>
+    <filter id="neon-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="0" stdDeviation="2" flood-color="#3b82f6" flood-opacity="0.8"/>
+    </filter>
+  </defs>
+  
+  <!-- Корпус телефона -->
+  <rect x="5" y="2" width="14" height="20" rx="3" stroke="#3b82f6" stroke-width="2" filter="url(#neon-glow)"/>
+  <!-- Динамик сверху -->
+  <line x1="10" y1="4" x2="14" y2="4" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" filter="url(#neon-glow)"/>
+  <!-- Кнопка/экранная черта снизу -->
+  <circle cx="12" cy="19" r="1" fill="#3b82f6" filter="url(#neon-glow)"/>
+</svg></span>
+                    <span class="service-name">Замена дисплея</span>
+                </div>
+                <span class="service-price">550 руб</span>
+            </div>
+
+            <div class="service-item">
+                <div class="service-info">
+                    <span class="service-icon"><svg class="neon-icon" viewBox="0 0 24 24" fill="none" xmlns="http://w3.org">
+  <!-- Тот же фильтр неонового свечения -->
+  <defs>
+    <filter id="neon-glow-speaker" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="0" stdDeviation="2" flood-color="#3b82f6" flood-opacity="0.8"/>
+    </filter>
+  </defs>
+  
+  <!-- Сам рупор / динамик -->
+  <path d="M11 5L6 9H2V15H6L11 19V5Z" stroke="#3b82f6" stroke-width="2" stroke-linejoin="round" filter="url(#neon-glow-speaker)"/>
+  
+  <!-- Звуковые волны (маленькая и большая) -->
+  <path d="M15.5 8.5C16.5 9.5 17 10.7 17 12C17 13.3 16.5 14.5 15.5 15.5" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" filter="url(#neon-glow-speaker)"/>
+  <path d="M19 5.5C20.8 7.3 21.5 9.6 21.5 12C21.5 14.4 20.8 16.7 19 18.5" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" filter="url(#neon-glow-speaker)"/>
+</svg></span>
+                    <span class="service-name">Чистка динамиков</span>
+                </div>
+                <span class="service-price">250 руб</span>
+            </div>
+
+            <div class="service-item">
+                <div class="service-info">
+                    <span class="service-icon"><svg class="neon-icon" viewBox="0 0 24 24" fill="none" xmlns="http://w3.org">
+  <!-- Фильтр для неонового свечения -->
+  <defs>
+    <filter id="neon-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="0" stdDeviation="2" flood-color="#3b82f6" flood-opacity="0.8"/>
+    </filter>
+  </defs>
+  
+  <!-- Корпус телефона -->
+  <rect x="5" y="2" width="14" height="20" rx="3" stroke="#3b82f6" stroke-width="2" filter="url(#neon-glow)"/>
+  <!-- Динамик сверху -->
+  <line x1="10" y1="4" x2="14" y2="4" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" filter="url(#neon-glow)"/>
+  <!-- Кнопка/экранная черта снизу -->
+  <circle cx="12" cy="19" r="1" fill="#3b82f6" filter="url(#neon-glow)"/>
+</svg></span>
+                    <span class="service-name">Замена корпуса</span>
+                </div>
+                <span class="service-price">700 руб</span>
+            </div>
+
+            <div class="service-item">
+                <div class="service-info">
+                    <span class="service-icon"><svg class="neon-icon" viewBox="0 0 24 24" fill="none" xmlns="http://w3.org">
+  <!-- Фильтр неонового свечения -->
+  <defs>
+    <filter id="neon-glow-tools" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="0" stdDeviation="2" flood-color="#3b82f6" flood-opacity="0.8"/>
+    </filter>
+  </defs>
+  
+  <!-- Отвертка -->
+  <path d="M19 5L14.5 9.5M17 3L21 7L19 9L15 5L17 3ZM14.5 9.5L5 19L3 21L5 19L14.5 9.5Z" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" filter="url(#neon-glow-tools)"/>
+  
+  <!-- Гаечный ключ -->
+  <path d="M5 5C3.5 6.5 3.5 9 5 10.5L9.5 15L11.5 13L7 8.5C6.5 8 6.5 7 7 6.5C7.5 6 8.5 6 9 6.5L13.5 11L15.5 9L11 4.5C9.5 3 7 3 5 5ZM9.5 15L19 21.5" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" filter="url(#neon-glow-tools)"/>
+</svg></span>
+                    <span class="service-name">Замена разъёма зарядки</span>
+                </div>
+                <span class="service-price">400 руб</span>
+            </div>
+
+            <!-- Колонка 2 -->
+            <div class="service-item">
+                <div class="service-info">
+                    <span class="service-icon"><svg class="neon-icon" viewBox="0 0 24 24" fill="none" xmlns="http://w3.org">
+  <!-- Фильтр неонового свечения -->
+  <defs>
+    <filter id="neon-glow-battery" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="0" stdDeviation="2" flood-color="#3b82f6" flood-opacity="0.8"/>
+    </filter>
+  </defs>
+  
+  <!-- Основной корпус аккумулятора -->
+  <rect x="3" y="6" width="15" height="12" rx="2" stroke="#3b82f6" stroke-width="2" filter="url(#neon-glow-battery)"/>
+  
+  <!-- Плюс/контакт батареи справа -->
+  <path d="M20 10V14" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" filter="url(#neon-glow-battery)"/>
+  
+  <!-- Значок молнии внутри (индикатор заряда) -->
+  <path d="M11 8L8 12.5H12L10 16" stroke="#3b82f6" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round" filter="url(#neon-glow-battery)"/>
+</svg></span>
+                    <span class="service-name">Замена АКБ</span>
+                </div>
+                <span class="service-price">400 руб</span>
+            </div>
+
+            <div class="service-item">
+                <div class="service-info">
+                    <span class="service-icon"><svg class="neon-icon" viewBox="0 0 24 24" fill="none" xmlns="http://w3.org">
+  <!-- Фильтр неонового свечения -->
+  <defs>
+    <filter id="neon-glow-camera" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="0" stdDeviation="2" flood-color="#3b82f6" flood-opacity="0.8"/>
+    </filter>
+  </defs>
+  
+  <!-- Корпус камеры -->
+  <path d="M23 19C23 20.1046 22.1046 21 21 21H3C1.89543 21 1 20.1046 1 19V8C1 6.89543 1.89543 6 3 6H7L9 3H15L17 6H21C22.1046 6 23 6.89543 23 8V19Z" stroke="#3b82f6" stroke-width="2" stroke-linejoin="round" filter="url(#neon-glow-camera)"/>
+  
+  <!-- Большой центральный объектив -->
+  <circle cx="12" cy="13.5" r="4.5" stroke="#3b82f6" stroke-width="2" filter="url(#neon-glow-camera)"/>
+  
+  <!-- Маленький глазок вспышки -->
+  <circle cx="19" cy="9" r="1" fill="#3b82f6" filter="url(#neon-glow-camera)"/>
+</svg></span>
+                    <span class="service-name">Замена камер</span>
+                </div>
+                <span class="service-price">450 руб</span>
+            </div>
+
+            <div class="service-item">
+                <div class="service-info">
+                    <span class="service-icon"><svg class="neon-icon" viewBox="0 0 24 24" fill="none" xmlns="http://w3.org">
+  <!-- Фильтр для неонового свечения -->
+  <defs>
+    <filter id="neon-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="0" stdDeviation="2" flood-color="#3b82f6" flood-opacity="0.8"/>
+    </filter>
+  </defs>
+  
+  <!-- Корпус телефона -->
+  <rect x="5" y="2" width="14" height="20" rx="3" stroke="#3b82f6" stroke-width="2" filter="url(#neon-glow)"/>
+  <!-- Динамик сверху -->
+  <line x1="10" y1="4" x2="14" y2="4" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" filter="url(#neon-glow)"/>
+  <!-- Кнопка/экранная черта снизу -->
+  <circle cx="12" cy="19" r="1" fill="#3b82f6" filter="url(#neon-glow)"/>
+</svg></span>
+                    <span class="service-name">Замена задней панели</span>
+                </div>
+                <span class="service-price">300 руб</span>
+            </div>
+
+            <div class="service-item">
+                <div class="service-info">
+                    <span class="service-icon"><svg class="neon-icon" viewBox="0 0 24 24" fill="none" xmlns="http://w3.org">
+  <!-- Фильтр неонового свечения -->
+  <defs>
+    <filter id="neon-glow-tools" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="0" stdDeviation="2" flood-color="#3b82f6" flood-opacity="0.8"/>
+    </filter>
+  </defs>
+  
+  <!-- Отвертка -->
+  <path d="M19 5L14.5 9.5M17 3L21 7L19 9L15 5L17 3ZM14.5 9.5L5 19L3 21L5 19L14.5 9.5Z" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" filter="url(#neon-glow-tools)"/>
+  
+  <!-- Гаечный ключ -->
+  <path d="M5 5C3.5 6.5 3.5 9 5 10.5L9.5 15L11.5 13L7 8.5C6.5 8 6.5 7 7 6.5C7.5 6 8.5 6 9 6.5L13.5 11L15.5 9L11 4.5C9.5 3 7 3 5 5ZM9.5 15L19 21.5" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" filter="url(#neon-glow-tools)"/>
+</svg></span>
+                    <span class="service-name">Чистка разъёма</span>
+                </div>
+                <span class="service-price">600 руб</span>
+            </div>
+
+            <div class="service-item">
+                <div class="service-info">
+                    <span class="service-icon"><svg class="neon-icon" viewBox="0 0 24 24" fill="none" xmlns="http://w3.org">
+  <!-- Фильтр неонового свечения -->
+  <defs>
+    <filter id="neon-glow-tools" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="0" stdDeviation="2" flood-color="#3b82f6" flood-opacity="0.8"/>
+    </filter>
+  </defs>
+  
+  <!-- Отвертка -->
+  <path d="M19 5L14.5 9.5M17 3L21 7L19 9L15 5L17 3ZM14.5 9.5L5 19L3 21L5 19L14.5 9.5Z" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" filter="url(#neon-glow-tools)"/>
+  
+  <!-- Гаечный ключ -->
+  <path d="M5 5C3.5 6.5 3.5 9 5 10.5L9.5 15L11.5 13L7 8.5C6.5 8 6.5 7 7 6.5C7.5 6 8.5 6 9 6.5L13.5 11L15.5 9L11 4.5C9.5 3 7 3 5 5ZM9.5 15L19 21.5" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" filter="url(#neon-glow-tools)"/>
+</svg></span>
+                    <span class="service-name">Чистка устройства</span>
+                </div>
+                <span class="service-price">200 руб</span>
+            </div>
+
+            <!-- Колонка 3 -->
+            <div class="service-item">
+                <div class="service-info">
+                    <span class="service-icon"><svg class="neon-icon" viewBox="0 0 24 24" fill="none" xmlns="http://w3.org">
+  <!-- Тот же фильтр неонового свечения -->
+  <defs>
+    <filter id="neon-glow-speaker" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="0" stdDeviation="2" flood-color="#3b82f6" flood-opacity="0.8"/>
+    </filter>
+  </defs>
+  
+  <!-- Сам рупор / динамик -->
+  <path d="M11 5L6 9H2V15H6L11 19V5Z" stroke="#3b82f6" stroke-width="2" stroke-linejoin="round" filter="url(#neon-glow-speaker)"/>
+  
+  <!-- Звуковые волны (маленькая и большая) -->
+  <path d="M15.5 8.5C16.5 9.5 17 10.7 17 12C17 13.3 16.5 14.5 15.5 15.5" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" filter="url(#neon-glow-speaker)"/>
+  <path d="M19 5.5C20.8 7.3 21.5 9.6 21.5 12C21.5 14.4 20.8 16.7 19 18.5" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" filter="url(#neon-glow-speaker)"/>
+</svg></span>
+                    <span class="service-name">Замена динамиков</span>
+                </div>
+                <span class="service-price">400 руб</span>
+            </div>
+
+            <div class="service-item">
+                <div class="service-info">
+                    <span class="service-icon"><svg class="neon-icon" viewBox="0 0 24 24" fill="none" xmlns="http://w3.org">
+  <!-- Фильтр для неонового свечения -->
+  <defs>
+    <filter id="neon-glow" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="0" stdDeviation="2" flood-color="#3b82f6" flood-opacity="0.8"/>
+    </filter>
+  </defs>
+  
+  <!-- Корпус телефона -->
+  <rect x="5" y="2" width="14" height="20" rx="3" stroke="#3b82f6" stroke-width="2" filter="url(#neon-glow)"/>
+  <!-- Динамик сверху -->
+  <line x1="10" y1="4" x2="14" y2="4" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" filter="url(#neon-glow)"/>
+  <!-- Кнопка/экранная черта снизу -->
+  <circle cx="12" cy="19" r="1" fill="#3b82f6" filter="url(#neon-glow)"/>
+</svg></span>
+                    <span class="service-name">Замена стекла камеры</span>
+                </div>
+                <span class="service-price">350 руб</span>
+            </div>
+
+            <div class="service-item">
+                <div class="service-info">
+                    <span class="service-icon"><svg class="neon-icon" viewBox="0 0 24 24" fill="none" xmlns="http://w3.org">
+  <!-- Фильтр неонового свечения -->
+  <defs>
+    <filter id="neon-glow-buttons" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="0" stdDeviation="2" flood-color="#3b82f6" flood-opacity="0.8"/>
+    </filter>
+  </defs>
+  
+  <!-- Контур корпуса телефона -->
+  <rect x="6" y="2" width="12" height="20" rx="2.5" stroke="#3b82f6" stroke-width="2" filter="url(#neon-glow-buttons)"/>
+  
+  <!-- Боковые кнопки слева (например, громкость) -->
+  <line x1="3" y1="6" x2="5" y2="6" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" filter="url(#neon-glow-buttons)"/>
+  <line x1="3" y1="10" x2="5" y2="10" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" filter="url(#neon-glow-buttons)"/>
+  
+  <!-- Боковая кнопка справа (например, питание) -->
+  <line x1="19" y1="8" x2="21" y2="8" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" filter="url(#neon-glow-buttons)"/>
+</svg></span>
+                    <span class="service-name">Замена кнопок</span>
+                </div>
+                <span class="service-price">300 руб</span>
+            </div>
+
+            <div class="service-item">
+                <div class="service-info">
+                    <span class="service-icon"><svg class="neon-icon" viewBox="0 0 24 24" fill="none" xmlns="http://w3.org">
+  <!-- Фильтр неонового свечения -->
+  <defs>
+    <filter id="neon-glow-fingerprint" x="-20%" y="-20%" width="140%" height="140%">
+      <feDropShadow dx="0" dy="0" stdDeviation="2" flood-color="#3b82f6" flood-opacity="0.8"/>
+    </filter>
+  </defs>
+  
+  <!-- Дуги отпечатка пальца -->
+  <path d="M12 2C8.13 2 5 5.13 5 9C5 10.57 5.5 12 6.34 13.19" stroke="#3b82f6" stroke-width="1.5" stroke-linecap="round" filter="url(#neon-glow-fingerprint)"/>
+  <path d="M19 9c0-3.87-3.13-7-7-7" stroke="#3b82f6" stroke-width="1.5" stroke-linecap="round" filter="url(#neon-glow-fingerprint)"/>
+  <path d="M8 9c0-2.21 1.79-4 4-4s4 1.79 4 4c0 1.18-.35 2.27-.96 3.19" stroke="#3b82f6" stroke-width="1.5" stroke-linecap="round" filter="url(#neon-glow-fingerprint)"/>
+  <path d="M12 11c-1.1 0-2-.9-2-2s.9-2 2-2 2 .9 2 2" stroke="#3b82f6" stroke-width="1.5" stroke-linecap="round" filter="url(#neon-glow-fingerprint)"/>
+  <path d="M16 16.21A8.987 8.987 0 0019 9" stroke="#3b82f6" stroke-width="1.5" stroke-linecap="round" filter="url(#neon-glow-fingerprint)"/>
+  <path d="M10.15 15.61C10.66 17.52 11.5 19.5 12 22" stroke="#3b82f6" stroke-width="1.5" stroke-linecap="round" filter="url(#neon-glow-fingerprint)"/>
+  <path d="M14 17.5c-.32 1.34-.67 2.59-.85 3.5" stroke="#3b82f6" stroke-width="1.5" stroke-linecap="round" filter="url(#neon-glow-fingerprint)"/>
+  <path d="M7.35 16.5C8 18.5 8.5 20 8.65 21" stroke="#3b82f6" stroke-width="1.5" stroke-linecap="round" filter="url(#neon-glow-fingerprint)"/>
+</svg></span>
+                    <span class="service-name">Замена сканера отпечатка пальца</span>
+                </div>
+                <span class="service-price">400 руб</span>
+            </div>
+        </div>
+    </div>
+    <div class="advantages-section">
+        <div class="advantages-container">
+
+            <!-- Преимущество 1 -->
+            <div class="advantage-item">
+                <div class="advantage-icon-box">
+                    <svg class="neon-icon" viewBox="0 0 24 24" fill="none" xmlns="http://w3.org">
+          <defs>
+            <filter id="neon-glow" x="-20%" y="-20%" width="140%" height="140%">
+              <feDropShadow dx="0" dy="0" stdDeviation="2" flood-color="#3b82f6" flood-opacity="0.8"/>
+            </filter>
+          </defs>
+          <!-- Шеврон/Знак качества в щите -->
+          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="#3b82f6" stroke-width="2" stroke-linejoin="round" filter="url(#neon-glow)"/>
+          <path d="M9 11l2 2 4-4" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" filter="url(#neon-glow)"/>
+        </svg>
+                </div>
+                <h3 class="advantage-title">Оригинальные запчасти</h3>
+                <p class="advantage-text">Используем только качественные детали</p>
+            </div>
+
+            <!-- Преимущество 2 -->
+            <div class="advantage-item">
+                <div class="advantage-icon-box">
+                    <svg class="neon-icon" viewBox="0 0 24 24" fill="none" xmlns="http://w3.org">
+          <path d="M12 22c5.523 0 10-4.477 10-10S17.523 2 12 2 2 6.477 2 12s4.477 10 10 10z" stroke="#3b82f6" stroke-width="2" filter="url(#neon-glow)"/>
+          <path d="M12 6v6l4 2" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" filter="url(#neon-glow)"/>
+        </svg>
+                </div>
+                <h3 class="advantage-title">Быстрые сроки</h3>
+                <p class="advantage-text">Большинство ремонтов выполняем за 15-60 минут</p>
+            </div>
+
+            <!-- Преимущество 3 -->
+            <div class="advantage-item">
+                <div class="advantage-icon-box">
+                    <svg class="neon-icon" viewBox="0 0 24 24" fill="none" xmlns="http://w3.org">
+          <!-- Гарантия / Щит -->
+          <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z" stroke="#3b82f6" stroke-width="2" stroke-linejoin="round" filter="url(#neon-glow)"/>
+        </svg>
+                </div>
+                <h3 class="advantage-title">Гарантия</h3>
+                <p class="advantage-text">Предоставляем гарантию на все виды работ</p>
+            </div>
+
+            <!-- Преимущество 4 -->
+            <div class="advantage-item">
+                <div class="advantage-icon-box">
+                    <svg class="neon-icon" viewBox="0 0 24 24" fill="none" xmlns="http://w3.org">
+          <!-- Цены / Монеты или кошелек -->
+          <path d="M12 2v20M17 5H9.5a3.5 3.5 0 000 7h5a3.5 3.5 0 010 7H6" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" filter="url(#neon-glow)"/>
+        </svg>
+                </div>
+                <h3 class="advantage-title">Доступные цены</h3>
+                <p class="advantage-text">Честные цены без скрытых доплат</p>
+            </div>
+
+        </div>
+    </div>
+    <div class="feedback-section" id="otzivi">
+        <!-- ЛЕВАЯ ЧАСТЬ: Слайдер отзывов -->
+        <div class="reviews-card">
+            <div class="card-header">
+                <h2 class="card-title">
+                    <span class="title-icon"><svg class="neon-icon" viewBox="0 0 24 24" fill="none" xmlns="http://w3.org">
+      <defs>
+        <filter id="neon-glow-comments" x="-20%" y="-20%" width="140%" height="140%">
+          <feDropShadow dx="0" dy="0" stdDeviation="2" flood-color="#3b82f6" flood-opacity="0.8"/>
+        </filter>
+      </defs>
+      <!-- Первое (главное) облако -->
+      <path d="M21 11.5a8.38 8.38 0 01-.9 3.8 8.5 8.5 0 01-7.6 4.7 8.38 8.38 0 01-3.8-.9L3 21l1.9-5.7a8.38 8.38 0 01-.9-3.8 8.5 8.5 0 014.7-7.6 8.38 8.38 0 013.8-.9h.5a8.48 8.48 0 018 8v.5z" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" filter="url(#neon-glow-comments)"/>
+    </svg></span> Отзывы клиентов
+                </h2>
+
+            </div>
+
+            <!-- Этот блок будет обновляться/заполняться через JS -->
+            <div class="review-content" id="js-review-content">
+                <div class="review-user-row">
+                    <svg class="neon-icon" viewBox="0 0 24 24" fill="none" xmlns="http://w3.org">
+    <defs>
+      <filter id="neon-glow-user" x="-20%" y="-20%" width="140%" height="140%">
+        <feDropShadow dx="0" dy="0" stdDeviation="2" flood-color="#3b82f6" flood-opacity="0.8"/>
+      </filter>
+    </defs>
+    <!-- Голова -->
+    <circle cx="12" cy="7" r="4" stroke="#3b82f6" stroke-width="2" filter="url(#neon-glow-user)"/>
+    <!-- Плечи -->
+    <path d="M4 21v-2a4 4 0 014-4h8a4 4 0 014 4v2" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" filter="url(#neon-glow-user)"/>
+  </svg>
+                    <div class="user-meta">
+                        <h4 class="user-name" id="js-user-name">Алексей</h4>
+                        <span class="user-service" id="js-user-service">В ремонт телефона</span>
+                    </div>
+                    <div class="review-stars" id="js-review-stars">
+                        ★★★★★
+                    </div>
+                </div>
+                <p class="review-text" id="js-review-text">
+                    Отличный сервис! Заменили дисплей на Xiaomi за 40 минут. Всё работает идеально. Рекомендую!
+                </p>
+                <span class="review-date" id="js-review-date">12 мая 2024</span>
+            </div>
+
+            <!-- Точки пагинации слайдера -->
+            <div class="slider-dots" id="js-slider-dots">
+                <span class="dot active"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+                <span class="dot"></span>
+            </div>
+        </div>
+
+        <!-- ПРАВАЯ ЧАСТЬ: Форма отправки отзыва -->
+        <div class="form-card">
+            <h2 class="card-title">Оцените нашу услугу</h2>
+            <p class="form-subtitle">Ваше мнение важно для нас!</p>
+
+            <form id="js-feedback-form">
+                <!-- Интерактивные звезды -->
+                <div class="rating-select" id="js-rating-select">
+                    <span class="star-btn" data-value="1">☆</span>
+                    <span class="star-btn" data-value="2">☆</span>
+                    <span class="star-btn" data-value="3">☆</span>
+                    <span class="star-btn" data-value="4">☆</span>
+                    <span class="star-btn" data-value="5">☆</span>
+                </div>
+
+                <textarea class="feedback-textarea" id="js-feedback-input" placeholder="Ваш отзыв..."></textarea>
+                <button type="submit" class="submit-btn">Отправить отзыв</button>
+            </form>
+        </div>
+    </div>
+    <div class="order-section" id="zayavka">
+        <div class="order-card">
+            <div class="order-header">
+                <h2 class="order-title">
+                    <span class="order-title-icon">
+          <svg class="neon-icon" viewBox="0 0 24 24" fill="none" xmlns="http://w3.org">
+            <defs>
+              <filter id="neon-glow-order" x="-20%" y="-20%" width="140%" height="140%">
+                <feDropShadow dx="0" dy="0" stdDeviation="2" flood-color="#3b82f6" flood-opacity="0.8"/>
+              </filter>
+            </defs>
+            <!-- Иконка блокнота/заявки -->
+            <path d="M14 2H6a2 2 0 00-2 2v16a2 2 0 002 2h12a2 2 0 002-2V8l-6-6z" stroke="#3b82f6" stroke-width="2" stroke-linejoin="round" filter="url(#neon-glow-order)"/>
+            <path d="M14 2v6h6M16 13H8M16 17H8M10 9H8" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" filter="url(#neon-glow-order)"/>
+          </svg>
+        </span> Оставить заявку на ремонт
+                </h2>
+                <p class="order-subtitle">Заполните форму, и мы свяжемся с вами в течение 10 минут</p>
+            </div>
+
+            <form id="js-order-form" class="order-form">
+                <!-- Поле: Имя -->
+                <div class="form-group">
+                    <label for="js-order-name" class="form-label">Ваше имя</label>
+                    <input type="text" id="js-order-name" class="form-input" placeholder="Иван Иванов" required>
+                </div>
+
+                <!-- Поле: Телефон -->
+                <div class="form-group">
+                    <label for="js-order-phone" class="form-label">Номер телефона</label>
+                    <input type="tel" id="js-order-phone" class="form-input" placeholder="+7 (999) 999-99-99" required>
+                </div>
+
+                <!-- Поле: Модель устройства -->
+                <div class="form-group">
+                    <label for="js-order-device" class="form-label">Модель устройства</label>
+                    <input type="text" id="js-order-device" class="form-input" placeholder="iPhone 14 Pro, Xiaomi Mi 11...">
+                </div>
+
+                <!-- Поле: Неисправность -->
+                <div class="form-group full-width">
+                    <label for="js-order-issue" class="form-label">Что случилось?</label>
+                    <textarea id="js-order-issue" class="form-textarea" placeholder="Разбился экран, телефон не включается, быстро разряжается..."></textarea>
+                </div>
+
+                <!-- Кнопка отправки -->
+                <div class="form-actions full-width">
+                    <button type="submit" class="order-submit-btn">Отправить заявку</button>
+                    <p class="privacy-note">Нажимая кнопку, вы соглашаетесь на обработку персональных данных</p>
+                </div>
+            </form>
+        </div>
+    </div>
+    <footer class="site-footer" id="ftr">
+        <div class="footer-container">
+
+            <!-- Блок 1: Логотип и описание -->
+            <div class="footer-block brand-block">
+                <div class="footer-logo">
+                    <span class="logo-icon">
+          <svg viewBox="0 0 24 24" fill="none" xmlns="http://w3.org">
+            <defs>
+              <filter id="footer-glow" x="-20%" y="-20%" width="140%" height="140%">
+                <feDropShadow dx="0" dy="0" stdDeviation="2" flood-color="#3b82f6" flood-opacity="0.8"/>
+              </filter>
+            </defs>
+            <rect x="5" y="2" width="14" height="20" rx="3" stroke="#3b82f6" stroke-width="2" filter="url(#footer-glow)"/>
+            <line x1="10" y1="4" x2="14" y2="4" stroke="#3b82f6" stroke-width="2" stroke-linecap="round" filter="url(#footer-glow)"/>
+            <circle cx="12" cy="19" r="1" fill="#3b82f6" filter="url(#footer-glow)"/>
+          </svg>
+        </span>
+                    <div class="logo-text">
+                        <span class="logo-title">Evgo<span>Tech</span></span>
+                        <span class="logo-subtitle">РЕМОНТ ТЕЛЕФОНОВ</span>
+                    </div>
+                </div>
+                <p class="footer-description">Профессиональный ремонт телефонов любой сложности.</p>
+            </div>
+
+            <!-- Блок 2: График работы -->
+            <div class="footer-block schedule-block">
+                <h3 class="footer-title">График работы</h3>
+                <p class="schedule-days">Пн - Сб</p>
+                <p class="schedule-time">08:00 - 20:00</p>
+
+            </div>
+
+            <!-- Блок 3: Контакты (Кнопка Telegram) -->
+            <div class="footer-block contact-block">
+                <h3 class="footer-title">Свяжитесь с нами</h3>
+                <a href="https://t.me" class="telegram-btn" target="_blank">
+                    <svg class="tg-icon" viewBox="0 0 24 24" fill="currentColor" xmlns="http://w3.org">
+          <path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 00-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.74-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.37.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .24z"/>
+        </svg> @evgotech
+                </a>
+            </div>
+
+            <!-- Блок 4: Социальные сети -->
+
+        </div>
+
+        </div>
+
+        <!-- Нижняя плашка (Копирайт) -->
+        <div class="footer-bottom">
+            <p>&copy; 2024 EvgoTech. Все права защищены.</p>
+        </div>
+    </footer>
+</body>
+<script src="script.js" defer></script>
+
+</html>
