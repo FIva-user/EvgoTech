@@ -520,16 +520,51 @@
             <p class="form-subtitle">Ваше мнение важно для нас!</p>
 
             <form id="js-feedback-form">
+                <!-- Поле: Имя пользователя -->
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="js-user-name-send">Ваше имя:</label>
+                        <input type="text" class="form-input" id="js-user-name-send" placeholder="Иван Иванов" required>
+                    </div>
+
+                    <!-- Поле: Выбор услуги -->
+                    <div class="form-group">
+                        <label for="js-service-select">Какую услугу вы оцениваете?</label>
+                        <select class="form-select" id="js-service-select" required>
+                <option value="" disabled selected>Выберите услугу из списка...</option>
+                <option value="Замена дисплея">Замена дисплея</option>
+                <option value="Чистка динамиков">Чистка динамиков</option>
+                <option value="Замена корпуса">Замена корпуса</option>
+                <option value="Замена разъёма зарядки">Замена разъёма зарядки</option>
+                <option value="Замена АКБ">Замена АКБ</option>
+                <option value="Замена камер">Замена камер</option>
+                <option value="Замена задней панели">Замена задней панели</option>
+                <option value="Чистка разъёма">Чистка разъёма</option>
+                <option value="Чистка устройства">Чистка устройства</option>
+                <option value="Замена динамиков">Замена динамиков</option>
+                <option value="Замена стекла камеры">Замена стекла камеры</option>
+                <option value="Замена кнопок">Замена кнопок</option>
+                <option value="Замена сканера отпечатка пальца">Замена сканера отпечатка пальца</option>
+            </select>
+                    </div>
+                </div>
                 <!-- Интерактивные звезды -->
-                <div class="rating-select" id="js-rating-select">
-                    <span class="star-btn" data-value="1">☆</span>
-                    <span class="star-btn" data-value="2">☆</span>
-                    <span class="star-btn" data-value="3">☆</span>
-                    <span class="star-btn" data-value="4">☆</span>
-                    <span class="star-btn" data-value="5">☆</span>
+                <div class="form-group">
+                    <label>Ваша оценка:</label>
+                    <div class="rating-select" id="js-rating-select">
+                        <span class="star-btn" data-value="1">☆</span>
+                        <span class="star-btn" data-value="2">☆</span>
+                        <span class="star-btn" data-value="3">☆</span>
+                        <span class="star-btn" data-value="4">☆</span>
+                        <span class="star-btn" data-value="5">☆</span>
+                    </div>
                 </div>
 
-                <textarea class="feedback-textarea" id="js-feedback-input" placeholder="Ваш отзыв..."></textarea>
+                <!-- Поле: Отзыв -->
+                <div class="form-group">
+                    <textarea class="feedback-textarea" id="js-feedback-input" placeholder="Ваш отзыв..."></textarea>
+                </div>
+
                 <button type="submit" class="submit-btn">Отправить отзыв</button>
             </form>
         </div>
@@ -551,42 +586,43 @@
           </svg>
         </span> Оставить заявку на ремонт
                 </h2>
-                <p class="order-subtitle">Заполните форму, и мы свяжемся с вами в течение 10 минут</p>
+                <p class="order-subtitle">Заполните форму, и мы свяжемся с вами в течение нескольких дней</p>
             </div>
 
             <form id="js-order-form" class="order-form">
                 <!-- Поле: Имя -->
                 <div class="form-group">
                     <label for="js-order-name" class="form-label">Ваше имя</label>
-                    <input type="text" id="js-order-name" class="form-input" placeholder="Иван Иванов" required>
+                    <input type="text" name="from_name" id="js-order-name" class="form-input" placeholder="Иван Иванов" required>
                 </div>
 
                 <!-- Поле: Телефон -->
                 <div class="form-group">
                     <label for="js-order-phone" class="form-label">Номер телефона</label>
-                    <input type="tel" id="js-order-phone" class="form-input" placeholder="+7 (999) 999-99-99" required>
+                    <input type="tel" name="user_phone" id="js-order-phone" class="form-input" placeholder="+7 (999) 999-99-99" required>
                 </div>
 
                 <!-- Поле: Модель устройства -->
                 <div class="form-group">
                     <label for="js-order-device" class="form-label">Модель устройства</label>
-                    <input type="text" id="js-order-device" class="form-input" placeholder="iPhone 14 Pro, Xiaomi Mi 11...">
+                    <input type="text" name="device_model" id="js-order-device" class="form-input" placeholder="iPhone 14 Pro, Xiaomi Mi 11...">
                 </div>
 
                 <!-- Поле: Неисправность -->
                 <div class="form-group full-width">
                     <label for="js-order-issue" class="form-label">Что случилось?</label>
-                    <textarea id="js-order-issue" class="form-textarea" placeholder="Разбился экран, телефон не включается, быстро разряжается..."></textarea>
+                    <textarea id="js-order-issue" name="message" class="form-textarea" placeholder="Разбился экран, телефон не включается, быстро разряжается..."></textarea>
                 </div>
 
                 <!-- Кнопка отправки -->
                 <div class="form-actions full-width">
-                    <button type="submit" class="order-submit-btn">Отправить заявку</button>
+                    <button type="submit" class="order-submit-btn" id="submit-btn">Отправить заявку</button>
                     <p class="privacy-note">Нажимая кнопку, вы соглашаетесь на обработку персональных данных</p>
                 </div>
             </form>
         </div>
     </div>
+
     <footer class="site-footer" id="ftr">
         <div class="footer-container">
 
@@ -642,6 +678,145 @@
             <p>&copy; 2024 EvgoTech. Все права защищены.</p>
         </div>
     </footer>
+    <script type="text/javascript" src="https://cdn.jsdelivr.net/npm/@emailjs/browser@4/dist/email.min.js"></script>
+    <script type="text/javascript">
+        (function() {
+            emailjs.init({
+                publicKey: "YRClMg6erV-hhyLWq", // Замените на ваш Public Key
+            });
+        })();
+    </script>
+    <script type="text/javascript">
+        const btn = document.getElementById('submit-btn');
+
+        document.getElementById('js-order-form').addEventListener('submit', function(event) {
+            event.preventDefault();
+
+            btn.value = 'Отправка...';
+            btn.disabled = true; // Блокируем кнопку, чтобы избежать повторных кликов
+
+            // Отправляем форму в EmailJS
+            emailjs.sendForm('service_mar61r6', 'template_e3jd6r8', this)
+                .then(() => {
+                    btn.value = 'Отправить заявку';
+                    btn.disabled = false;
+                    alert('Заявка успешно отправлена! Мы свяжемся с вами.');
+                    this.reset(); // Очищаем форму после успешной отправки
+                }, (err) => {
+                    btn.value = 'Отправить заявку';
+                    btn.disabled = false;
+                    alert('Ошибка при отправке: ' + JSON.stringify(err));
+                });
+        });
+    </script>
+    <script type="text/javascript">
+        document.addEventListener('DOMContentLoaded', () => {
+
+            // 2. Поиск всех необходимых элементов на странице
+            const form = document.getElementById('js-feedback-form');
+            const ratingSelect = document.getElementById('js-rating-select');
+            const stars = ratingSelect.querySelectorAll('.star-btn');
+
+            const userNameInput = document.getElementById('js-user-name-send');
+            const serviceSelect = document.getElementById('js-service-select');
+            const feedbackInput = document.getElementById('js-feedback-input');
+            const submitBtn = form.querySelector('.submit-btn');
+
+            // Переменная для хранения выбранной оценки
+            let currentRating = 0;
+
+            // 3. Логика работы интерактивных звезд (hover и click)
+            stars.forEach(star => {
+                // Подсветка звезд при наведении курсора
+                star.addEventListener('mouseover', () => {
+                    const hoverValue = parseInt(star.getAttribute('data-value'));
+                    highlightStars(hoverValue);
+                });
+
+                // Возврат к сохраненной оценке, когда курсор уходит
+                star.addEventListener('mouseout', () => {
+                    highlightStars(currentRating);
+                });
+
+                // Фиксация оценки при клике на звезду
+                star.addEventListener('click', () => {
+                    currentRating = parseInt(star.getAttribute('data-value'));
+                    highlightStars(currentRating);
+                });
+            });
+
+            // Функция для визуального окрашивания звезд
+            function highlightStars(rating) {
+                stars.forEach(star => {
+                    const starValue = parseInt(star.getAttribute('data-value'));
+                    if (starValue <= rating) {
+                        star.textContent = '★'; // Закрашенная звезда
+                        star.classList.add('active');
+                    } else {
+                        star.textContent = '☆'; // Пустая звезда
+                        star.classList.remove('active');
+                    }
+                });
+            }
+
+            // 4. Обработка отправки всей формы
+            form.addEventListener('submit', (e) => {
+                e.preventDefault(); // Запрещаем перезагрузку страницы
+
+                // Проверка: выбрал ли пользователь оценку в звездах
+                if (currentRating === 0) {
+                    alert('Пожалуйста, выберите оценку в звездах!');
+                    return;
+                }
+
+                // Защита от повторных отправк: блокируем кнопку
+                submitBtn.disabled = true;
+                submitBtn.textContent = 'Отправка...';
+
+                // Генерация текущей даты и времени на устройстве пользователя
+                const now = new Date();
+                const currentDate = now.toLocaleDateString('ru-RU');
+                const currentTime = now.toLocaleTimeString('ru-RU', {
+                    hour: '2-digit',
+                    minute: '2-digit'
+                });
+
+                // Формирование объекта с данными для шаблона EmailJS
+                // Имена свойств слева должны в точности совпадать с {{тегами}} в EmailJS!
+                const templateParams = {
+                    user_name: userNameInput.value.trim(),
+                    service_name: serviceSelect.value,
+                    user_rating: currentRating,
+                    user_comment: feedbackInput.value.trim() || "Без комментария",
+                    date_now: currentDate,
+                    time_now: currentTime
+                };
+
+                // Отправка данных на сервера EmailJS
+                emailjs.send('service_mar61r6', 'template_vrji2y9', templateParams)
+                    .then(() => {
+                        // Действия при успешной отправке
+                        alert('Спасибо! Ваш отзыв успешно отправлен.');
+
+                        // Полный сброс формы и звезд в исходное состояние
+                        form.reset();
+                        currentRating = 0;
+                        highlightStars(0);
+                    })
+                    .catch((error) => {
+                        // Действия при возникновении ошибки
+                        console.error('Ошибка при работе с EmailJS:', error);
+                        alert('Произошла ошибка при отправке. Пожалуйста, попробуйте позже.');
+                    })
+                    .finally(() => {
+                        // В любом случае возвращаем кнопку в рабочее состояние
+                        submitBtn.disabled = false;
+                        submitBtn.textContent = 'Отправить отзыв';
+                    });
+            });
+        });
+    </script>
+
 </body>
 <script src="script.js" defer></script>
 

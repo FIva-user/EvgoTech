@@ -739,6 +739,11 @@ a {
     display: flex;
     gap: 5px;
     margin-bottom: 20px;
+    font-size: 30px;
+    /* Размер звезд */
+    cursor: pointer;
+    user-select: none;
+    /* Чтобы текст не выделялся при частых кликах */
 }
 
 .star-btn {
@@ -748,10 +753,62 @@ a {
     transition: color 0.2s;
 }
 
+
+/* Цвет звезд при наведении или в активном состоянии */
+
+.star-btn:hover,
+.star-btn.active {
+    color: #ffcc00;
+    /* Золотой цвет */
+}
+
 .star-btn.selected,
 .star-btn:hover {
     color: #eab308;
     /* Подсветка золотым при выборе/наведении */
+}
+
+.form-row {
+    display: flex;
+    gap: 15px;
+    /* Отступ между полем имени и услуги */
+    margin-bottom: 15px;
+    /* Отступ от всей строки вниз */
+}
+
+
+/* Настройки для каждого блока внутри строки */
+
+.form-row .form-group {
+    display: flex;
+    flex-direction: column;
+    flex: 1;
+    /* Поля делят пространство поровну */
+    min-width: 200px;
+    /* Минимальная ширина поля до переноса */
+}
+
+
+/* Базовые стили отображения элементов (если у вас их еще нет) */
+
+.form-input,
+.form-select {
+    width: 100%;
+    padding: 10px;
+    background-color: transparent;
+    box-sizing: border-box;
+    border: 1px solid rgba(255, 255, 255, 0.08);
+    border-radius: 4px;
+    font-size: 14px;
+    color: #a0aec0;
+    border-radius: 6px;
+    height: 40px;
+}
+
+.form-group label {
+    margin-bottom: 5px;
+    font-weight: bold;
+    font-size: 14px;
 }
 
 
@@ -1230,5 +1287,10 @@ a {
     .order-submit-btn {
         max-width: 100%;
         /* Кнопка на весь экран телефона */
+    }
+    .form-row {
+        flex-direction: column;
+        /* На маленьких экранах поля встанут друг под друга */
+        gap: 10px;
     }
 }
